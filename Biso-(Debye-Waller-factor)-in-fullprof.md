@@ -18,4 +18,4 @@ h = H + k: reciprocal lattice vector + propagation vector
 
 $T_j(iso)$: isotropic temperature factor (Biso)
 
-question: Biso in crystal structure factor and magnetic structure factor for the same atom are the same or not??
+**question: Biso in crystal structure factor and magnetic structure factor for the same atom are the same or not??**
