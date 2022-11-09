@@ -16,6 +16,6 @@ $B_j$: isotropic temperature factor (Biso)
 
 h = H + k: reciprocal lattice vector + propagation vector
 
-$T_j(iso)$: isotropic temperature factor (Biso)
+$T_j(iso)=exp(-B_j sin^2\theta/\lambda^2)$: isotropic temperature factor (Biso)
 
 **question: Biso in crystal structure factor and magnetic structure factor for the same atom are the same or not??**
