@@ -9,9 +9,14 @@
    >          1   4.00   0.00   0.00   -0.00  -66.99   0.00   0.00  14.87  14.87
 
 Drive s2 to the calculted s2 postion. Drive s1 to xx degree (rotate the sample), and keep an eye on the monitor. When counting of monitor increases suddendly, it means there is a peak. Then runscan s1 in a narrow range to look for the accurate peak postion. 
-<img width="576" alt="Untitled" src="https://user-images.githubusercontent.com/92529666/213077754-9fe0084c-440b-49f1-9708-ac6c26c0e32d.png">
+Drive s1 to the peak postion. Finally, runscan sgu,sgl to look for the best tilt angle. If the tilt angle is large (>1 deg), adjust the crystal to reduce the tilt angle. Finally, save the s1, s2, sgu, sgl. 
 
-Drive s1 to the peak postion. Finally, runscan sgu,sgl to look for the best tilt angle. If the tilt angle is large (>1 deg), adjust the crystal to reduce the tilt angle. Finally, save the s1, s2, sgu, sgl. We need to confirm which scattering plane corresponds to the intensity peak. For example, if this peak is (0,4,0), we should see another peak (4,0,0) by rotate s1 90 deg. After rotate 45 deg, we can see (1,1,0) peak. 
+   > command: tasub addref 4 0 0
+   > output:  QH     QK     QL      s1      s2    sgu    sgl     EI     EF
+   >         4.00   0.00   0.00  -33.42  -66.99   0.00   0.00  14.87  14.87
+
+We need to confirm which scattering plane corresponds to the intensity peak. For example, if this peak is (4,0,0), we should see another peak (0,4,0) by rotate s1 90 deg. After rotate 45 deg, we can see (1,1,0) peak. 
+
 4. we get accurate s1, s2, sgu, sgl values for 2 (h,k,l) scattering plane. Then make UB matrix from such values. With UB matrix, we can do q scan for the crystal. To test we get the correct UB matrix, do qscan around (4,0,0), (0,4,0) (1,1,0). If we see peak at (4,0,0), (0,4,0) (1,1,0), that means we get correct UB matrix. If there is a slight shift, it can be corrected by update cell parameters. 
 
 
