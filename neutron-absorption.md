@@ -1,0 +1,1 @@
+B-10(Boron) has large neutron absorpton cross section. The material with B-10 is used to absorb neutron, for example it is used in beam-stop.
