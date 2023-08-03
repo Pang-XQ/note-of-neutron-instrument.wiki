@@ -1,0 +1,1 @@
+The principle of ESR measurement is similar as NMR. A better name should be 'SMR', so why is it not?
